@@ -7,7 +7,7 @@ export default function Hero() {
     <section id="home" className="relative min-h-screen flex items-center pt-20 pb-16">
       <div className="container mx-auto px-6 max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
-          
+
           <div className="order-2 lg:order-1 flex flex-col space-y-8">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -19,13 +19,13 @@ export default function Hero() {
                 <span className="w-2 h-2 rounded-full bg-primary mr-2 animate-pulse"></span>
                 Available for work
               </div>
-              
+
               <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight leading-tight">
                 Hi, I'm <span className="text-white">Wanda</span>
                 <br />
                 <span className="text-gradient">Fullstack Developer</span>
               </h1>
-              
+
               <p className="text-lg md:text-xl text-muted-foreground max-w-lg leading-relaxed mix-blend-lighten">
                 I build professional, modern, and elegant digital experiences. Passionate about creating premium tech startup-like interfaces with clean code and smooth animations.
               </p>
@@ -67,7 +67,7 @@ export default function Hero() {
           >
             {/* Decoration */}
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-full blur-[80px] -z-10 w-[80%] h-[80%] m-auto" />
-            
+
             <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-full p-2 glass border border-white/10 overflow-hidden group">
               <div className="absolute inset-0 border-2 border-primary/30 rounded-full animate-[spin_10s_linear_infinite]" style={{ borderStyle: 'dashed' }}></div>
               <img
@@ -76,10 +76,10 @@ export default function Hero() {
                 className="w-full h-full object-cover rounded-full filter grayscale hover:grayscale-0 transition-all duration-500"
               />
             </div>
-            
+
             {/* Floating badges */}
-            <motion.div 
-              animate={{ y: [0, -10, 0] }} 
+            <motion.div
+              animate={{ y: [0, -10, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
               className="absolute top-10 right-0 lg:-right-4 glass px-4 py-3 rounded-2xl border border-white/10 backdrop-blur-md flex items-center gap-3"
             >
@@ -92,8 +92,8 @@ export default function Hero() {
               </div>
             </motion.div>
 
-            <motion.div 
-              animate={{ y: [0, 15, 0] }} 
+            <motion.div
+              animate={{ y: [0, 15, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               className="absolute bottom-10 left-0 lg:-left-4 glass px-4 py-3 rounded-2xl border border-white/10 backdrop-blur-md flex items-center gap-3"
             >
