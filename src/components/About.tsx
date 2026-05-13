@@ -38,10 +38,10 @@ export default function About() {
             className="space-y-6 text-muted-foreground text-lg leading-relaxed"
           >
             <p>
-              I am a passionate technologist dedicated to building elegant, high-performance web applications. My journey started with a deep curiosity for how things work, evolving into a career where I blend design aesthetics with robust engineering.
+             I am an IT and networking student passionate about web development, networking, and modern technology solutions. I enjoy building responsive and user-friendly websites while exploring networking infrastructure, server management, and cybersecurity fundamentals through real projects and internship experience.
             </p>
             <p>
-              I specialize in bridging the gap between design and development, ensuring that every product I build not only looks premium but also performs exceptionally under the hood. From fluid animations to scalable backend architectures, I handle the entire stack with precision.
+              By combining creativity with technical problem-solving, I focus on creating digital solutions that are both functional and visually appealing. I continuously improve my skills in development and networking to grow into a professional developer and network engineer in the future.
             </p>
           </motion.div>
 
