@@ -23,11 +23,11 @@ export default function Hero() {
               <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight leading-tight">
                 Hi, I'm <span className="text-white">Wanda</span>
                 <br />
-                <span className="text-gradient">Fullstack Developer</span>
+                <span className="text-gradient">Ntworking & Developer</span>
               </h1>
 
               <p className="text-lg md:text-xl text-muted-foreground max-w-lg leading-relaxed mix-blend-lighten">
-                I build professional, modern, and elegant digital experiences. Passionate about creating premium tech startup-like interfaces with clean code and smooth animations.
+                I am an IT and networking student passionate about web development, networking, and modern technology solutions. I enjoy building responsive and user-friendly websites while exploring networking infrastructure, server management, and cybersecurity fundamentals through real projects and internship experience.
               </p>
             </motion.div>
 

@@ -4,25 +4,25 @@ import { ExternalLink, Github } from 'lucide-react';
 
 const projects = [
   {
-    title: 'Fintech Dashboard',
-    description: 'A modern, high-performance financial dashboard for tracking investments and analytics with real-time data.',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
+    title: 'Lima Bintang Home Care',
+    description: 'Lima Bintang Home Care is a professional home care service platform dedicated to providing high-quality, compassionate, and reliable healthcare assistance for patients at home. The service is designed to support individuals who need medical care, elderly assistance, or recovery support in a comfortable and familiar environment.',
+    image: './public/bintang.png',
     tags: ['React', 'TypeScript', 'TailwindCSS', 'Recharts'],
-    links: { demo: '#', github: '#' }
+    links: { demo: 'https://tutelagesdnbhdindo.com/', github: '#' }
   },
   {
-    title: 'AI Startup Landing Page',
-    description: 'An elegant, conversion-optimized landing page for an artificial intelligence SaaS platform.',
-    image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop',
+    title: 'Pustaka Digital',
+    description: 'Pustaka Digital is a modern digital library platform that simplifies book management and borrowing for schools and educational institutions. It allows users to easily browse, search, and manage book collections through a responsive and user-friendly interface.',
+    image: './public/perpus.png',
     tags: ['Next.js', 'Framer Motion', 'TailwindCSS'],
-    links: { demo: '#', github: '#' }
+    links: { demo: 'https://pustaka-digital-gray.vercel.app/', github: '#' }
   },
   {
     title: 'E-Commerce Platform',
-    description: 'A robust fullstack e-commerce solution with integrated payment gateways and inventory management.',
-    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1000&auto=format&fit=crop',
+    description: 'UMKM PRO is a modern digital platform designed to help small and medium enterprises (UMKM) manage and grow their businesses more efficiently. It provides tools for product management, sales tracking, and business promotion in one integrated system.',
+    image: './public/umkmpro.png',
     tags: ['Laravel', 'Vue.js', 'MySQL', 'Stripe'],
-    links: { demo: '#', github: '#' }
+    links: { demo: 'https://umkmpro.vercel.app/', github: '#' }
   }
 ];
 
